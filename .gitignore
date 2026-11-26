@@ -1,3 +1,6 @@
+# Private local folder (reports, study notes, LinkedIn assets)
+intern/
+
 # Build
 build/
 cmake-build-*/
