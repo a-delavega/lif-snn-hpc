@@ -1,0 +1,35 @@
+# Build
+build/
+cmake-build-*/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (generated locally)
+results/*.csv
+results/*.png
+results/*.h5
+
+# Compiled
+*.o
+*.a
+*.so
+*.exe
+
+# CUDA
+*.ptx
+*.cubin
+*.fatbin
+
+# Profiling
+*.nsys-rep
+*.ncu-rep
+*.sqlite
