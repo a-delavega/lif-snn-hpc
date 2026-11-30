@@ -16,6 +16,7 @@ include(GoogleTest)
 # ── Test executable ────────────────────────────────────────────
 add_executable(lif_snn_tests
     test_placeholder.cpp
+    test_config.cpp
 )
 
 target_link_libraries(lif_snn_tests
