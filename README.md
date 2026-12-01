@@ -18,9 +18,6 @@
 
 **lif-snn-hpc** is a performance engineering study of large-scale Leaky Integrate-and-Fire (LIF) spiking neural network simulation. The project systematically investigates the fundamental HPC bottlenecks that arise when scaling neuromorphic workloads — sparse irregular memory access, atomic contention under convergent fan-in, and distributed synchronization barriers — through incremental parallelization across CPU (OpenMP), GPU (CUDA), and multi-node (MPI) backends.
 
-> [!NOTE]
-> This project is explicitly designed as a research-oriented engineering portfolio for graduate-level applications in high-performance computing and computational neuroscience (EPFL, ETH Zürich, CERN openlab). All performance claims are hypotheses validated through instrumented measurement at each development phase.
-
 ## Motivation
 
 Spiking Neural Network (SNN) simulation at biologically relevant scales — $10^5$ to $10^7$ neurons, $10^8$ to $10^9$ synapses — is **not compute-bound**. The core bottleneck lies in memory hierarchy efficiency and interconnect subsystems. Unlike deep learning frameworks that delegate hardware management to high-level abstractions, this simulator exposes and instruments the physical characteristics of the underlying hardware: L1/L3 cache misses, warp divergence, DRAM bandwidth limits, and network interconnect latency.
